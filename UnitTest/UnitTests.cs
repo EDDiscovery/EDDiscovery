@@ -35,6 +35,7 @@ namespace UnitTest
             ItemData.Initialise();
             Stars.Prepopulate();                                // we do it this way instead of statically because we don't want them autofilled
             Planets.Prepopulate();
+            EngineeringRecipe.Initialise();
 
             EliteConfigInstance.InstanceOptions = new EliteOptions();
             EliteConfigInstance.InstanceConfig = new EliteConfig();
