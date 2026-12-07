@@ -1362,6 +1362,7 @@ F6D3C9C3B20E15: "Stronghold" @
 // these are the ones which can't be satisfied from ModulePartNames
 
 SECTION ModuleTypeNames
+109CAF3FBA7707: "Emissions Control" @
 7B680AE998E654: "Surface Mining" @
 74C8CD195A9A7B: "Pacifier Frag Cannon" @
 84B8326146D262: "Cargo Scanner" @
@@ -1476,6 +1477,7 @@ D800B8604577F9: "Hatch Breaker Limpet Controller" @
 05E2BAA5813FF1: "Xeno Limpet Controller" @
 8ADBF0F4706D99: "Universal Multi Limpet Controller" @
 7053E88EB58EE7: "Mine Launcher" @
+805F0F45F6F033: "FSD Destabiliser Mine Launcher" @
 80DAB55450B89D: "Shock Mine Launcher" @
 2D355576AB8BE1: "Abrasion Blaster" @
 7458B9B45AF75C: "Seismic Charge Launcher" @
@@ -1693,6 +1695,7 @@ F4A2558C583E61: "Limpet Controller 1" @
 
 SECTION StationServices
 
+3331FD928E93D8: "Record Cleaner" @
 4D720898E61E8B: "Apex Interstellar" @
 A8CF8DE554773A: "Autodock" @
 882219054258CA: "Bartender" @
