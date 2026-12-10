@@ -1317,6 +1317,9 @@ SECTION SecurityTypes
 
 A124947CBD2D1D: "Low" => "低(Low)"
 D404968EA90B07: "Medium" => "中(Medium)"
+E9458D1FE1F5A7: "High Criminal" @
+A15CE7BA1AA39E: "Medium Criminal" @
+139A91FAB565B3: "Low Criminal" @
 B1A5954A483F8F: "High" => "高(High)"
 765F9880243902: "Lawless" => "无法律管制(Lawless)"
 
@@ -1362,6 +1365,7 @@ F6D3C9C3B20E15: "Stronghold" => "堡垒"
 // these are the ones which can't be satisfied from ModulePartNames
 
 SECTION ModuleTypeNames
+109CAF3FBA7707: "Emissions Control" @
 7B680AE998E654: "Surface Mining" @
 74C8CD195A9A7B: "Pacifier Frag Cannon" => "‘调停者’霰弹炮"
 84B8326146D262: "Cargo Scanner" => "货舱扫描器"
@@ -1408,6 +1412,9 @@ C74FD9714E38B2: "Small" => "小型"
 32978FBE93D3BE: "Huge" => "巨型"
 DEB4A070484561: "Tiny" => "微型"
 
+625D71B3429C5D: "Scan Scrambler" @
+BF3602F7860F60: "Manifest Scan Neutraliser" @
+410706D3C97A63: "Emissions Sink Stabiliser" @
 1F4A6D7872C157: "Lightweight Alloy" => "轻质合金(Lightweight Alloy)"
 2FFB3A2CBCF67A: "Reinforced Alloy" => "重型合金(Reinforced Alloy)"
 57ECD1BCDAF154: "Military Grade Composite" => "军用级复材(Military Grade Composite)"
@@ -1473,6 +1480,7 @@ D800B8604577F9: "Hatch Breaker Limpet Controller" => "破舱无人机控制器"
 05E2BAA5813FF1: "Xeno Limpet Controller" => "反外星无人机控制器"
 8ADBF0F4706D99: "Universal Multi Limpet Controller" => "通用多功能无人机控制器"
 7053E88EB58EE7: "Mine Launcher" => "空雷发射器"
+805F0F45F6F033: "FSD Destabiliser Mine Launcher" @
 80DAB55450B89D: "Shock Mine Launcher" => "震撼空雷发射器"
 2D355576AB8BE1: "Abrasion Blaster" => "表层冲蚀矿枪"
 7458B9B45AF75C: "Seismic Charge Launcher" => "深层震波炸药发射器"
@@ -1690,6 +1698,7 @@ F4A2558C583E61: "Limpet Controller 1" @
 
 SECTION StationServices
 
+3331FD928E93D8: "Record Cleaner" @
 4D720898E61E8B: "Apex Interstellar" => "Apex星际运输"
 A8CF8DE554773A: "Autodock" => "自动停靠"
 882219054258CA: "Bartender" => "酒保"

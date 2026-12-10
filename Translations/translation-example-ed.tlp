@@ -1317,6 +1317,9 @@ SECTION SecurityTypes
 
 A124947CBD2D1D: "Low" @
 D404968EA90B07: "Medium" @
+E9458D1FE1F5A7: "High Criminal" @
+A15CE7BA1AA39E: "Medium Criminal" @
+139A91FAB565B3: "Low Criminal" @
 B1A5954A483F8F: "High" @
 765F9880243902: "Lawless" @
 

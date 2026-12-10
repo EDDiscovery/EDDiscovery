@@ -18,6 +18,8 @@ FEB62C499A2500: "Buy Drones" => "Покупка дронов"
 DECEEF4C721E9F: "Cockpit Breached" => "Пробоина в фонаре кабины"
 5C0DE795E1E9F4: "Collect Cargo" => "Груз собран"
 B268ED0B4B607A: "Commit Crime" => "Совершено преступление"
+6E5E624EA3FDD1: "Crime Bounty Payoff" @
+C20884333793ED: "Crime Confirm" @
 8F950E8AA5B28D: "Community Goal" => "Цели сообщества"
 D901282523F7E6: "Community Goal Join" => "Присоединение к цели сообщества"
 157888363FB63B: "Community Goal Reward" => "Награда цели сообщества"

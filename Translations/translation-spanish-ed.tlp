@@ -1317,6 +1317,9 @@ SECTION SecurityTypes
 
 A124947CBD2D1D: "Low" => "Baja"
 D404968EA90B07: "Medium" => "Media"
+E9458D1FE1F5A7: "High Criminal" @
+A15CE7BA1AA39E: "Medium Criminal" @
+139A91FAB565B3: "Low Criminal" @
 B1A5954A483F8F: "High" => "Alta"
 765F9880243902: "Lawless" => "Sin Ley"
 
@@ -1362,6 +1365,7 @@ F6D3C9C3B20E15: "Stronghold" => "Bastión"
 // these are the ones which can't be satisfied from ModulePartNames
 
 SECTION ModuleTypeNames
+109CAF3FBA7707: "Emissions Control" @
 7B680AE998E654: "Surface Mining" @
 74C8CD195A9A7B: "Pacifier Frag Cannon" => "Cañón de Fragmentación Pacificador"
 84B8326146D262: "Cargo Scanner" @
@@ -1408,6 +1412,9 @@ C74FD9714E38B2: "Small" => "Pequeño"
 32978FBE93D3BE: "Huge" => "Enorme"
 DEB4A070484561: "Tiny" => "Diminuto"
 
+625D71B3429C5D: "Scan Scrambler" @
+BF3602F7860F60: "Manifest Scan Neutraliser" @
+410706D3C97A63: "Emissions Sink Stabiliser" @
 1F4A6D7872C157: "Lightweight Alloy" => "Aleación Ligera"
 2FFB3A2CBCF67A: "Reinforced Alloy" => "Aleación Reforzada"
 57ECD1BCDAF154: "Military Grade Composite" => "Compuesto de Grado Militar"
@@ -1473,6 +1480,7 @@ D800B8604577F9: "Hatch Breaker Limpet Controller" => "Lanzador Dron Extractor"
 05E2BAA5813FF1: "Xeno Limpet Controller" => "Lanzador Dron Xeno"
 8ADBF0F4706D99: "Universal Multi Limpet Controller" => "Multilanzador Dron Universal"
 7053E88EB58EE7: "Mine Launcher" => "Lanzaminas"
+805F0F45F6F033: "FSD Destabiliser Mine Launcher" @
 80DAB55450B89D: "Shock Mine Launcher" => "Lanzaminas de Impacto"
 2D355576AB8BE1: "Abrasion Blaster" => "Destructor de Abrasión"
 7458B9B45AF75C: "Seismic Charge Launcher" => "Lanzador de Carga Sísmica"
@@ -1690,6 +1698,7 @@ F4A2558C583E61: "Limpet Controller 1" => "Controlador de Dron 1"
 
 SECTION StationServices
 
+3331FD928E93D8: "Record Cleaner" @
 4D720898E61E8B: "Apex Interstellar" @
 A8CF8DE554773A: "Autodock" => "Aterrizaje Automático"
 882219054258CA: "Bartender" => "Camarero"
