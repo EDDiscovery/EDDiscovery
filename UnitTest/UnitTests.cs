@@ -17,7 +17,6 @@ namespace UnitTest
             InitializeComponent();
         }
 
-
         protected override void OnShown(EventArgs e)
         {
             base.OnShown(e);
@@ -37,8 +36,8 @@ namespace UnitTest
             Planets.Prepopulate();
             EngineeringRecipe.Initialise();
 
-            EliteConfigInstance.InstanceOptions = new EliteOptions();
-            EliteConfigInstance.InstanceConfig = new EliteConfig();
+            EliteConfigInstance.InstanceOptions = CurrentEliteOptions;
+            EliteConfigInstance.InstanceConfig = CurrentEliteConfig;
 
             theme = new ThemeList();
             theme.LoadBaseThemes();
@@ -183,16 +182,28 @@ namespace UnitTest
 
         #endregion
 
-        class EliteConfig : IEliteConfig
+        private void extButtonDrawnClose_Click(object sender, EventArgs e)
         {
-            public WebExternalDataLookup WebLookup => WebExternalDataLookup.None;
+            utbe?.Stop();
+            Close();
+        }
+
+
+        #region ConfigOptions
+
+        public static EliteOptions CurrentEliteOptions = new EliteOptions();
+        public static EliteConfig CurrentEliteConfig = new EliteConfig();
+
+        public class EliteConfig : IEliteConfig
+        {
+            public WebExternalDataLookup WebLookup { get; set; } = WebExternalDataLookup.None;
             public DateTime ConvertTimeToSelectedFromUTC(DateTime t)
             {
                 return t;
             }
         }
 
-        class EliteOptions : IEliteOptions
+        public class EliteOptions : IEliteOptions
         {
 
             public string SystemDatabasePath => throw new NotImplementedException();
@@ -216,11 +227,8 @@ namespace UnitTest
             public bool VerboseOutput => true;
         }
 
-        private void extButtonDrawnClose_Click(object sender, EventArgs e)
-        {
-            utbe?.Stop();
-            Close();
-        }
+        #endregion
+
 
         int testset = 0;
         int testno = 0;

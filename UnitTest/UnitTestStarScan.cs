@@ -108,7 +108,7 @@ namespace UnitTest
             if (Directory.Exists(folder))
             {
                 var files = System.IO.Directory.EnumerateFiles(folder, "*.json");
-                //var files = System.IO.Directory.EnumerateFiles(folder, "9*.json");
+                //var files = System.IO.Directory.EnumerateFiles(folder, "col285.json");
                 foreach (var f in files.EmptyIfNull())
                 {
                     string name = System.IO.Path.GetFileNameWithoutExtension(f);
@@ -179,6 +179,16 @@ namespace UnitTest
                     string path = Path.Combine(outpath, final.System.Name.SafeFileString()) + ".png";
                     final.DrawSystemToFile(path, width, showmaterials);
                 }
+
+                // optional, do a web lookup and see what we get
+
+                //{
+                //    UnitTest.UnitTests.CurrentEliteConfig.WebLookup = WebExternalDataLookup.EDSM;
+                //    EliteDangerousCore.StarScan2.SystemNode thruweb = ss.FindSystemSynchronous(syst, true);
+                //    string path = Path.Combine(outpath, final.System.Name.SafeFileString()) + ".web.png";
+                //    final.DrawSystemToFile(path, width, showmaterials);
+                //    UnitTest.UnitTests.CurrentEliteConfig.WebLookup = WebExternalDataLookup.None;
+                //}
 
                 return final;
             }
