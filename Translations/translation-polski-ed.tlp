@@ -15,7 +15,7 @@ F96FC172EEE044: "Herbig Ae/Be class star" => "Gwiazda typu Herbig Ae/Be"
 0B02505D1BF26B: "T Tauri star" => "Gwiazda typu T Tauri"
 3DFECCB7DD6E22: "Wolf-Rayet {0} class star" => "Gwiazda Wolfa-Rayeta {0}"
 08669A9269C246: "Carbon {0} class star" => "Gwiazda węglowa {0}"
-7BF6F814D38980: "Intermediate low Zirconium Monoxide MS class star" @
+7BF6F814D38980: "Intermediate low Zirconium Monoxide MS class star" => "Gwiazda pośrednia MS (niska zawartość ZrO)"
 170A80DC1E0554: "Cool Giant Zirconium Monoxide rich S class star" => "Chłodny olbrzym typu S bogaty w tlenek cyrkonu"
 8CDEC5119408C0: "White Dwarf {0} class star" => "Biały Karzeł {0}"
 88F658977AF588: "Neutron Star" => "Gwiazda Neutronowa"
@@ -1054,7 +1054,7 @@ SECTION Stations
 4CB8D8545ED6BF: "Station" => "Stacja"
 
 SECTION Misc
-7548AB52C3D1D5: "Power" @
+7548AB52C3D1D5: "Power" => "Potęga"
 44F6AF6945544C: "Quantity" => "Ilość"
 171A0606F7C745: "Group" => "Grupa"
 160F06D4799C85: "Purchase" => "Zakup"
@@ -1317,9 +1317,9 @@ SECTION SecurityTypes
 
 A124947CBD2D1D: "Low" => "Niski"
 D404968EA90B07: "Medium" => "Średni"
-E9458D1FE1F5A7: "High Criminal" => "Wysoki (rządy przestępców)"
-A15CE7BA1AA39E: "Medium Criminal" => "Średni (rządy przestępców)"
-139A91FAB565B3: "Low Criminal" => "Niski (rządy przestępców)"
+E9458D1FE1F5A7: "High Criminal" => "Wysoka przestępczość"
+A15CE7BA1AA39E: "Medium Criminal" => "Średnia przestępczość"
+139A91FAB565B3: "Low Criminal" => "Niska przestępczość"
 B1A5954A483F8F: "High" => "Wysoki"
 765F9880243902: "Lawless" => "Bez egzekwowania prawa"
 
@@ -1328,7 +1328,7 @@ SECTION StarportStates
 643321EE0FC5B8: "Under Repairs" => "W trakcie naprawy"
 F34FB6E3669DFD: "Abandoned" => "Opuszczony"
 DA33E1B7E0C4EA: "Construction" => "Budowa"
-18FC67B9AB74B9: "Damaged Human" @
+18FC67B9AB74B9: "Damaged Human" => "Uszk. stacja ludzi"
 
 SECTION StarportTypes
 
@@ -1347,12 +1347,12 @@ E2407F2BA86D9F: "Space Construction Depot" => "Orbitalny skład budowlany"
 72D0849A72AB18: "Planetary Construction Depot" => "Planetarny skład budowlany"
 2D68CF109D6809: "Dockable Planet Station" => "Stacja planetarna z możliwością dokowania"
 D089EF39D4EA65: "Construction POI" => "Punkt budowy"
-39A76A40856116: "Dodec" @
+39A76A40856116: "Dodec" => "Dodec"
 9267B3634807D3: "Outpost Scientific" => "Placówka naukowa"
 
 SECTION PowerPlayStates
 
-BAEE3A8199D1C1: "In Prepare Radius" @
+BAEE3A8199D1C1: "In Prepare Radius" => "Strefa przygot."
 D8B21A674C893B: "Prepared" => "Przygotowany"
 FD83DA39F2DA91: "Contested" => "Sporny"
 30401222095701: "Controlled" => "Kontrolowany"
@@ -1698,7 +1698,7 @@ F4A2558C583E61: "Limpet Controller 1" @
 
 SECTION StationServices
 
-3331FD928E93D8: "Record Cleaner" @
+3331FD928E93D8: "Record Cleaner" => "Usuwanie wpisów z kartoteki"
 4D720898E61E8B: "Apex Interstellar" @
 A8CF8DE554773A: "Autodock" => "Automatyczne dokowanie"
 882219054258CA: "Bartender" => "Barman"
@@ -1717,14 +1717,14 @@ CE58D89A4E21CC: "Interstellar Factors Contact" => "Kontakt z Interstellar Factor
 E2CCAE04963449: "Initiatives" => "Inicjatywy"
 DF9FFF10547920: "Livery" => "Personalizacja wyglądu"
 87E1A3CD31659F: "Missions Generated" => "Wygenerowane misje"
-4C43E25D84B7F8: "On Dock Mission" @
+4C43E25D84B7F8: "On Dock Mission" => "Misja po zadok."
 47B3D6DC1170FA: "Refuel" => "Tankowanie"
 3CCF7127AB2FFF: "Restock" => "Uzupełnianie zapasów"
 55DE88709232EC: "Shop" => "Sklep"
 AD038C447F5DE3: "Social Space" => "Strefa społeczna"
 D286137F857962: "Station Menu" => "Menu stacji"
 BB15267B3070D3: "Station Operations" => "Operacje stacji"
-221B7518505747: "Tuning" @
+221B7518505747: "Tuning" => "Tuning"
 60200FB3E2E83B: "Construction Services" => "Usługi budowlane"
 AA300EF7059881: "Refinery Contact" => "Kontakt z rafinerią"
 2E40E3A594EE09: "System Colonisation" => "Kolonizacja układu"
